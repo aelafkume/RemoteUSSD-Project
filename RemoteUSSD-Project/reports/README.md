@@ -36,17 +36,3 @@ Accordingly, runtime-dependent observations are clearly identified as
 pending validation and are not presented as confirmed runtime
 vulnerabilities.
 
-## Publication safety
-
-Before publishing this repository, verify that it does not contain:
-
-- administrator tokens;
-- device tokens;
-- `.env` files;
-- private keys;
-- signing keys;
-- personal phone numbers;
-- real USSD transaction data;
-- private database contents;
-- production credentials;
-- private server configuration.
